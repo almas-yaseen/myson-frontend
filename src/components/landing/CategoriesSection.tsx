@@ -6,22 +6,22 @@ import { useNavigate } from "react-router"
 const categories = [
     {
         title: 'Offer Zone',
-        imageUrl: 'https://dms.mydukaan.io/original/webp/media/c74f22ef-eaa2-404b-832c-7d43fc0c8d86.gif',
+        imageUrl: '/images/categories/offer-zone.gif',
         brandId: null,
     },
     {
         title: 'Western',
-        imageUrl: 'https://lighthousefnb.com/wp-content/uploads/2024/08/WBM-1080-T.png',
+        imageUrl: '/images/categories/western.webp',
         brandId: '6875e4fa935282540f89f056',
     },
     {
         title: 'Hoshizaki',
-        imageUrl: 'https://www.hoshizaki-sea.com/wp-content/uploads/2024/11/4.-HW-320B-1.png',
+        imageUrl: '/images/categories/hoshizaki.png',
         brandId: '6875e3e7935282540f89f007',
     },
     {
         title: 'Dihr',
-        imageUrl: 'https://www.scotsice.com.au/_images/_dihr/RX101E.jpg',
+        imageUrl: '/images/categories/dihr.jpg',
         brandId: '6877b5f926411edca3952a65',
     },
     {
